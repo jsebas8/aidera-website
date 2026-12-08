@@ -1,0 +1,40 @@
+{
+  "name": "Aidera",
+  "wordmark": {
+    "accent": "Ai",
+    "rest": "DERA"
+  },
+  "previewUrl": "https://jsebas8.github.io/aidera-website/",
+  "favicon": "assets/favicon.svg",
+  "socialImage": "assets/social-preview.png",
+  "palette": {
+    "night": "#131826",
+    "black": "#111318",
+    "cobalt": "#2454B8",
+    "mist": "#EEF3F9",
+    "white": "#FFFFFF",
+    "turquoise": "#35D6E6"
+  },
+  "portrait": {
+    "src": "assets/assistant-approved.webp",
+    "width": 1229,
+    "height": 1280,
+    "position": "50% 10%",
+    "alt": {
+      "en": "Aidera’s virtual assistant for real estate professionals.",
+      "es": "Asistente virtual de Aidera para profesionales inmobiliarios."
+    }
+  },
+  "metadata": {
+    "en": {
+      "title": "Aidera — AI for real estate · Design preview",
+      "description": "Your clients. Your business. Your AI assistant. Explore a fictional example of real estate conversations with Aidera.",
+      "locale": "en_US"
+    },
+    "es": {
+      "title": "Aidera — IA para el sector inmobiliario · Vista previa de diseño",
+      "description": "Tus clientes. Tu negocio. Tu asistente con IA. Explora un ejemplo ficticio de conversaciones inmobiliarias con Aidera.",
+      "locale": "es_ES"
+    }
+  }
+}

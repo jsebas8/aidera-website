@@ -1,0 +1,18 @@
+{
+ "en": {
+  "navLabel":"Main navigation", "menu":"Menu", "skip":"Skip to content", "product":"Product", "features":"Features", "how":"How it works", "preview":"Design preview", "language":"Language", "home":"Aidera — home",
+  "eyebrow":"AI for real estate", "headline":["Your clients. Your business.","Your AI assistant."], "lead":"Turn conversations into opportunities, 24/7.", "cta":"See a demo",
+  "benefitsTitle":"Focus on closing. We'll handle the conversations.", "benefits":["24/7 assistance","Property recommendations","Human handoff"],
+  "sectorTitle":"Built for real estate professionals", "sectorBody":"Respond on WhatsApp using your authorized property information. Manage conversations from one workspace.",
+  "stepsTitle":"How it works", "steps":[["Connect","Connect your WhatsApp channel."],["Configure","Set up your assistant with your business and property information."],["Engage","Respond to buyers and sellers with help from Aidera."]],
+  "demoTitle":"Product demo", "fiction":"Fictional example", "buyer":"Buyer", "buyerMessage":"Do you have any two-bedroom apartments in Brickell?", "assistantMessage":"Here's one from our example inventory. Would you like me to connect you with an agent?", "property":"Example property · Brickell · 2 bedrooms", "finalCta":"Explore the demo", "portraitPending":"Approved portrait pending"
+ },
+ "es": {
+  "navLabel":"Navegación principal", "menu":"Menú", "skip":"Saltar al contenido", "product":"Producto", "features":"Beneficios", "how":"Cómo funciona", "preview":"Vista previa de diseño", "language":"Idioma", "home":"Aidera — inicio",
+  "eyebrow":"IA para el sector inmobiliario", "headline":["Tus clientes. Tu negocio.","Tu asistente con IA."], "lead":"Convierte conversaciones en oportunidades, las 24 horas.", "cta":"Ver demostración",
+  "benefitsTitle":"Enfócate en cerrar. Aidera se encarga de las conversaciones.", "benefits":["Atención 24/7","Recomendaciones de propiedades","Atención por un agente cuando haga falta"],
+  "sectorTitle":"Diseñado para profesionales inmobiliarios", "sectorBody":"Responde por WhatsApp con la información autorizada de tus propiedades. Gestiona las conversaciones desde un solo lugar.",
+  "stepsTitle":"Cómo funciona", "steps":[["Conecta","Conecta tu canal de WhatsApp."],["Configura","Configura tu asistente con la información de tu negocio y tus propiedades."],["Atiende","Responde a compradores y vendedores con ayuda de Aidera."]],
+  "demoTitle":"Demostración del producto", "fiction":"Ejemplo ficticio", "buyer":"Comprador", "buyerMessage":"¿Tienen apartamentos de dos habitaciones en Brickell?", "assistantMessage":"Te muestro uno del inventario de ejemplo. ¿Quieres que te ponga en contacto con un agente?", "property":"Propiedad de ejemplo · Brickell · 2 habitaciones", "finalCta":"Explorar la demostración", "portraitPending":"Retrato aprobado pendiente"
+ }
+}

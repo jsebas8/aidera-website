@@ -1,0 +1,16 @@
+{
+  "approvedDistributionHashUnchangedByBuild": true,
+  "originalPngExcludedFromDist": true,
+  "originalPngExcludedFromGit": true,
+  "optimizedPortraitMatchesWeb02": true,
+  "noindexBothLanguages": true,
+  "localBuild": "passed",
+  "staticChecks": "passed",
+  "designOrContentChanges": false,
+  "repository": "jsebas8/aidera-website",
+  "branch": "main",
+  "remoteVisibility": "public (unchanged)",
+  "previousPagesMode": "legacy / main / root",
+  "plannedPagesMode": "workflow / dist",
+  "mvpModified": false
+}

@@ -1,0 +1,108 @@
+{
+  "delivery": "WEB-02",
+  "status": "IMPLEMENTED_LOCALLY_READY_FOR_VISUAL_ACCEPTANCE",
+  "asset": {
+    "original": {
+      "path": "src/assets/assistant-approved-original.png",
+      "format": "PNG",
+      "width": 1229,
+      "height": 1280,
+      "bytes": 2162374,
+      "sha256": "d7754f3197f33c11bc78c95d20940388dd5fb15f37fe07181d70a9b7d24ee326",
+      "unchanged": true
+    },
+    "optimized": {
+      "path": "src/assets/assistant-approved.webp",
+      "format": "WebP",
+      "width": 1229,
+      "height": 1280,
+      "bytes": 341176,
+      "quality": 0.96,
+      "sha256": "b8b6af7b7fd09d897057674f17391e979c4b847dcc8972e5ff9e829a2c167b19",
+      "reductionPercent": 84.22,
+      "resized": false,
+      "retouched": false
+    },
+    "originalExcludedFromPublicDist": true
+  },
+  "integration": {
+    "desktop": "Right-side portrait, object-fit cover, object-position 50% 10%; text and CTA unchanged on the left",
+    "mobile": "Original 1229:1280 aspect ratio; portrait below text and CTA",
+    "transition": "Four edge CSS gradients only; source pixels not changed",
+    "faceAndPinVisible": {
+      "390": true,
+      "768": true,
+      "1440": true
+    },
+    "visualQuality": "No perceptible degradation in side-by-side/full-resolution and rendered review",
+    "pendingIndicatorRemoved": true,
+    "pinUsedOutsidePortrait": false
+  },
+  "checks": {
+    "build": "passed",
+    "staticChecks": "passed",
+    "syntaxChecks": "passed",
+    "browserCombinations": 12,
+    "widths": [
+      390,
+      768,
+      1440
+    ],
+    "languages": [
+      "en",
+      "es"
+    ],
+    "prefixes": [
+      "/",
+      "/aidera-website/"
+    ],
+    "keyboard": "passed",
+    "anchorsAndCta": "passed",
+    "noJavaScript": "passed",
+    "noindex": "preserved",
+    "horizontalOverflow": false,
+    "foreignRequests": [],
+    "consoleErrors": [],
+    "protectedFilesUnchanged": {
+      "content.json": true,
+      "src/template.mjs": true,
+      "src/app.js": true,
+      "src/assets/favicon.svg": true,
+      "src/assets/social-preview.svg": true,
+      "src/assets/social-preview.png": true,
+      ".github/workflows/pages.yml": true
+    }
+  },
+  "filesCreated": [
+    "src/assets/assistant-approved.webp",
+    "qa/web02-verification.json",
+    "qa/screenshots/tablet-en.png",
+    "qa/screenshots/tablet-es.png"
+  ],
+  "filesModified": [
+    "brand.json",
+    "src/styles.css",
+    "scripts/build.mjs",
+    "scripts/check.mjs",
+    "qa/browser-check.mjs",
+    "README.md",
+    "qa/browser-results.json",
+    "qa/screenshots/desktop-en.png",
+    "qa/screenshots/desktop-es.png",
+    "qa/screenshots/mobile-en.png",
+    "qa/screenshots/mobile-es.png",
+    "dist/ generated static output"
+  ],
+  "preview": {
+    "en": "http://127.0.0.1:8088/",
+    "es": "http://127.0.0.1:8088/es/"
+  },
+  "defects": [],
+  "limitations": [
+    "Final visual acceptance belongs to Branding and UX/UI; no publication is implied."
+  ],
+  "mvpModified": false,
+  "published": false,
+  "commit": false,
+  "push": false
+}

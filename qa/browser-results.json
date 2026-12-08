@@ -1,0 +1,217 @@
+{
+  "runs": [
+    {
+      "prefix": "/",
+      "lang": "en",
+      "width": 390,
+      "scrollWidth": 390,
+      "title": "Aidera — AI for real estate · Design preview",
+      "h1": 1,
+      "noindex": "noindex",
+      "cta": [
+        "#demo",
+        "#demo"
+      ],
+      "images": true,
+      "overflow": []
+    },
+    {
+      "prefix": "/",
+      "lang": "en",
+      "width": 768,
+      "scrollWidth": 768,
+      "title": "Aidera — AI for real estate · Design preview",
+      "h1": 1,
+      "noindex": "noindex",
+      "cta": [
+        "#demo",
+        "#demo"
+      ],
+      "images": true,
+      "overflow": []
+    },
+    {
+      "prefix": "/",
+      "lang": "en",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "title": "Aidera — AI for real estate · Design preview",
+      "h1": 1,
+      "noindex": "noindex",
+      "cta": [
+        "#demo",
+        "#demo"
+      ],
+      "images": true,
+      "overflow": []
+    },
+    {
+      "prefix": "/",
+      "lang": "es",
+      "width": 390,
+      "scrollWidth": 390,
+      "title": "Aidera — IA para el sector inmobiliario · Vista previa de diseño",
+      "h1": 1,
+      "noindex": "noindex",
+      "cta": [
+        "#demo",
+        "#demo"
+      ],
+      "images": true,
+      "overflow": []
+    },
+    {
+      "prefix": "/",
+      "lang": "es",
+      "width": 768,
+      "scrollWidth": 768,
+      "title": "Aidera — IA para el sector inmobiliario · Vista previa de diseño",
+      "h1": 1,
+      "noindex": "noindex",
+      "cta": [
+        "#demo",
+        "#demo"
+      ],
+      "images": true,
+      "overflow": []
+    },
+    {
+      "prefix": "/",
+      "lang": "es",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "title": "Aidera — IA para el sector inmobiliario · Vista previa de diseño",
+      "h1": 1,
+      "noindex": "noindex",
+      "cta": [
+        "#demo",
+        "#demo"
+      ],
+      "images": true,
+      "overflow": []
+    },
+    {
+      "prefix": "/aidera-website/",
+      "lang": "en",
+      "width": 390,
+      "scrollWidth": 390,
+      "title": "Aidera — AI for real estate · Design preview",
+      "h1": 1,
+      "noindex": "noindex",
+      "cta": [
+        "#demo",
+        "#demo"
+      ],
+      "images": true,
+      "overflow": []
+    },
+    {
+      "prefix": "/aidera-website/",
+      "lang": "en",
+      "width": 768,
+      "scrollWidth": 768,
+      "title": "Aidera — AI for real estate · Design preview",
+      "h1": 1,
+      "noindex": "noindex",
+      "cta": [
+        "#demo",
+        "#demo"
+      ],
+      "images": true,
+      "overflow": []
+    },
+    {
+      "prefix": "/aidera-website/",
+      "lang": "en",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "title": "Aidera — AI for real estate · Design preview",
+      "h1": 1,
+      "noindex": "noindex",
+      "cta": [
+        "#demo",
+        "#demo"
+      ],
+      "images": true,
+      "overflow": []
+    },
+    {
+      "prefix": "/aidera-website/",
+      "lang": "es",
+      "width": 390,
+      "scrollWidth": 390,
+      "title": "Aidera — IA para el sector inmobiliario · Vista previa de diseño",
+      "h1": 1,
+      "noindex": "noindex",
+      "cta": [
+        "#demo",
+        "#demo"
+      ],
+      "images": true,
+      "overflow": []
+    },
+    {
+      "prefix": "/aidera-website/",
+      "lang": "es",
+      "width": 768,
+      "scrollWidth": 768,
+      "title": "Aidera — IA para el sector inmobiliario · Vista previa de diseño",
+      "h1": 1,
+      "noindex": "noindex",
+      "cta": [
+        "#demo",
+        "#demo"
+      ],
+      "images": true,
+      "overflow": []
+    },
+    {
+      "prefix": "/aidera-website/",
+      "lang": "es",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "title": "Aidera — IA para el sector inmobiliario · Vista previa de diseño",
+      "h1": 1,
+      "noindex": "noindex",
+      "cta": [
+        "#demo",
+        "#demo"
+      ],
+      "images": true,
+      "overflow": []
+    }
+  ],
+  "keyboardMenu": true,
+  "languageSectionPreserved": true,
+  "noJavaScript": {
+    "languages": [
+      "en",
+      "es"
+    ],
+    "prefixes": [
+      "/",
+      "/aidera-website/"
+    ],
+    "passed": true
+  },
+  "reducedMotion": true,
+  "foreignRequests": [],
+  "consoleErrors": [],
+  "requests": [
+    "http://127.0.0.1:8088/",
+    "http://127.0.0.1:8088/brand.css",
+    "http://127.0.0.1:8088/styles.css",
+    "http://127.0.0.1:8088/app.js",
+    "http://127.0.0.1:8088/assets/assistant-approved.webp",
+    "http://127.0.0.1:8088/es/",
+    "http://127.0.0.1:8088/aidera-website/",
+    "http://127.0.0.1:8088/aidera-website/brand.css",
+    "http://127.0.0.1:8088/aidera-website/styles.css",
+    "http://127.0.0.1:8088/aidera-website/app.js",
+    "http://127.0.0.1:8088/aidera-website/assets/assistant-approved.webp",
+    "http://127.0.0.1:8088/aidera-website/assets/favicon.svg",
+    "http://127.0.0.1:8088/aidera-website/es/",
+    "http://127.0.0.1:8088/aidera-website/es/index.html"
+  ],
+  "portrait": "Approved original integrated as WebP; no placeholder, face/pin visually reviewed"
+}

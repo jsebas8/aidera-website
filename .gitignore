@@ -4,3 +4,13 @@
 *.log
 node_modules/
 __pycache__/
+
+# Local review artifacts; never publish
+.local-backup/
+qa/screenshots/
+.DS_Store
+node_modules/
+
+# WEB-03: retain approved high-resolution source only locally
+src/assets/assistant-approved-original.png
+qa/web03/screenshots/

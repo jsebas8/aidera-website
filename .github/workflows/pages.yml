@@ -1,0 +1,37 @@
+# Prepared for review only. No push trigger. Do not run until publication is authorized.
+name: Publish approved static preview
+on:
+  workflow_dispatch:
+    inputs:
+      publication_approved:
+        description: 'Run only after explicit project approval to publish'
+        required: true
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: inputs.publication_approved == true
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate generated static files
+        run: node scripts/build.mjs && node scripts/check.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v5
